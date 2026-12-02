@@ -1,0 +1,6 @@
+.env
+src/env
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+playlist_items_*.json
