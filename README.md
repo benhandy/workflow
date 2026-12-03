@@ -1,6 +1,10 @@
 # Workflow
 
-Selected projects in data engineering, analytics, and applied machine learning. Most are exploratory notebooks and small tools rather than maintained packages.
+This repository contains personal projects where I explore data analysis, data science, and data engineering.
+
+I mostly use AWS suite for cloud hosting and python/SQL for extract, transform, and load (ETL) processes.
+
+I am deeply interested in all stages of the data lifecycle.
 
 ## Featured project: batch processing from an API
 
